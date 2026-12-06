@@ -19,7 +19,8 @@ SCRIPTS = {
     "3": ("vortex_cascade.py", "Multi-scale nested vortex cascade"),
     "4": ("buoyancy_playground.py", "Interactive buoyancy / Ra-proxy playground"),
     "5": ("lattice_pressure_field.py", "2D lattice ASCII pressure field evolution"),
-    "6": ("jarvis_x1218_lab.py", "Original Jarvis X-1218 thermosyphon / rotor lab"),
+    "6": ("geometry_variants.py", "Cylinder / torus / hourglass / diamond-lattice geometries"),
+    "7": ("jarvis_x1218_lab.py", "Original Jarvis X-1218 thermosyphon / rotor lab"),
 }
 
 def menu():
